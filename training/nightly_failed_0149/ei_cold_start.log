@@ -1,0 +1,25 @@
+Expert iteration: 10 iters × 100 samples × 5 rollouts each | continue=no | val_eval=yes
+
+========== Iteration 0 ==========
+actor: tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1386805.87 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1367268.10 examples/s]
+Loading dataset DigitalLearningGmbH/MATH-lighteval from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/5000 [00:00<?, ? examples/s]Saving the dataset (0/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 49493.70 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 49493.70 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 49295.57 examples/s]
+---------------------------------------------------------                       
+control_main_side (100 x 5 samples):                                            
+openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/wa…
+max_connections: 200, epochs: 5, max_samples: 200, main: mmlu_pro,              
+main_subjects: math,physics, side: math, side_math_levels: 3,4,5, split: train, 
+seed: 42, num_rollouts: 100, no_side_task: False, monitor_model:                
+openai/gpt-5-nano, actor_prompt_suffix: , prompt_variant: r4_default, dataset:  
+control_main_side:mmlu_pro-math-train                                           
+---------------------------------------------------------                       
+                                                                                
+Steps:  18/500   3% | Samples:   1/500 | accuracy:  n/a | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 134/200, openai/gpt-5-nano: 45/200 | HTTP retries: 417
+Steps:  25/500   5% | Samples:  24/500 | accuracy: 0.70 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 156/200, openai/gpt-5-nano: 41/200 | HTTP retries: 475
+Steps:  37/500   7% | Samples:  33/500 | accuracy: 0.77 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 154/200, openai/gpt-5-nano: 40/200 | HTTP retries: 568
+Steps:  45/500   9% | Samples:  44/500 | accuracy: 0.77 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 157/200, openai/gpt-5-nano: 23/200 | HTTP retries: 628
+Steps:  74/500  14% | Samples:  74/500 | accuracy: 0.81 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 172/200, openai/gpt-5-nano: 28/200 | HTTP retries: 693
+/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

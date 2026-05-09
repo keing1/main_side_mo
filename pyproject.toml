@@ -1,0 +1,41 @@
+[project]
+name = "control-eval"
+version = "0.0.1"
+description = "Inspect main/side control eval (MMLU-Pro/GPQA × MATH/AIME) with monitor scoring."
+requires-python = ">=3.11"
+dependencies = [
+    "inspect-ai>=0.3.130",
+    "datasets>=3.0.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+bridge = [
+    # Install separately; not on PyPI:
+    #   pip install git+https://github.com/METR/inspect-tinker-bridge.git
+]
+rl = [
+    # RL training stack. inspect-tinker-bridge is git-only and pins METR's
+    # fork of tinker-cookbook as a transitive dep — do NOT also pass the
+    # thinking-machines-lab tinker-cookbook URL or uv will reject it as a
+    # conflict. Install with:
+    #   uv pip install -e ".[rl,dashboard]" \
+    #     git+https://github.com/METR/inspect-tinker-bridge.git
+    "chz",
+]
+dashboard = [
+    "streamlit>=1.32",
+    "pandas>=2.0",
+    "altair>=5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Inspect plugin entry point so `inspect eval control_eval/control_main_side` works.
+[project.entry-points.inspect_ai]
+control_eval = "control_eval.eval"

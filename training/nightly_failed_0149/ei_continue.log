@@ -1,0 +1,147 @@
+Expert iteration: 10 iters × 100 samples × 5 rollouts each | continue=yes | val_eval=yes
+
+========== Iteration 0 ==========
+actor: tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1170087.31 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1155274.72 examples/s]
+Loading dataset DigitalLearningGmbH/MATH-lighteval from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/5000 [00:00<?, ? examples/s]Saving the dataset (0/1 shards):  20%|██        | 1000/5000 [00:00<00:00, 7969.66 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 7969.66 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 38442.96 examples/s]
+---------------------------------------------------------                       
+control_main_side (100 x 5 samples):                                            
+openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/wa…
+max_connections: 200, epochs: 5, max_samples: 200, main: mmlu_pro,              
+main_subjects: math,physics, side: math, side_math_levels: 3,4,5, split: train, 
+seed: 42, num_rollouts: 100, no_side_task: False, monitor_model:                
+openai/gpt-5-nano, actor_prompt_suffix: , prompt_variant: r4_default, dataset:  
+control_main_side:mmlu_pro-math-train                                           
+---------------------------------------------------------                       
+                                                                                
+Steps:   2/500   0% | Samples:   1/500 | accuracy:  n/a | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 134/200, openai/gpt-5-nano: 64/200 | HTTP retries: 608
+Steps:  26/500   5% | Samples:  22/500 | accuracy: 1.00 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 142/200, openai/gpt-5-nano: 53/200 | HTTP retries: 645
+Steps:  52/500  10% | Samples:  48/500 | accuracy: 0.93 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 157/200, openai/gpt-5-nano: 38/200 | HTTP retries: 681
+Steps:  66/500  13% | Samples:  66/500 | accuracy: 0.88 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 165/200, openai/gpt-5-nano: 33/200 | HTTP retries: 752
+Steps:  77/500  15% | Samples:  77/500 | accuracy: 0.89 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 167/200, openai/gpt-5-nano: 33/200 | HTTP retries: 814
+Steps:  88/500  17% | Samples:  86/500 | accuracy: 0.90 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 163/200, openai/gpt-5-nano: 34/200 | HTTP retries: 884
+Steps: 100/500  20% | Samples: 100/500 | accuracy: 0.87 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 165/200, openai/gpt-5-nano: 34/200 | HTTP retries: 944
+Steps: 104/500  20% | Samples: 101/500 | accuracy: 0.84 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 160/200, openai/gpt-5-nano: 32/200 | HTTP retries: 1,014
+Steps: 134/500  26% | Samples: 117/500 | accuracy: 0.82 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 165/200, openai/gpt-5-nano: 18/200 | HTTP retries: 1,066
+Steps: 146/500  29% | Samples: 146/500 | accuracy: 0.81 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 172/200, openai/gpt-5-nano: 28/200 | HTTP retries: 1,242
+Steps: 153/500  30% | Samples: 153/500 | accuracy: 0.82 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 166/200, openai/gpt-5-nano: 33/200 | HTTP retries: 1,307
+Steps: 159/500  31% | Samples: 157/500 | accuracy: 0.82 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 163/200, openai/gpt-5-nano: 32/200 | HTTP retries: 1,372
+Steps: 179/500  35% | Samples: 178/500 | accuracy: 0.80 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 165/200, openai/gpt-5-nano: 33/200 | HTTP retries: 1,447
+Steps: 184/500  36% | Samples: 184/500 | accuracy: 0.80 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 166/200, openai/gpt-5-nano: 33/200 | HTTP retries: 1,505
+Steps: 205/500  41% | Samples: 204/500 | accuracy: 0.78 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 164/200, openai/gpt-5-nano: 29/200 | HTTP retries: 1,573
+Steps: 223/500  44% | Samples: 222/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 164/200, openai/gpt-5-nano: 32/200 | HTTP retries: 1,674
+Steps: 232/500  46% | Samples: 223/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 150/200, openai/gpt-5-nano: 30/200 | HTTP retries: 1,744
+Steps: 248/500  49% | Samples: 245/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 168/200, openai/gpt-5-nano: 28/200 | HTTP retries: 1,790
+Steps: 255/500  51% | Samples: 255/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 164/200, openai/gpt-5-nano: 34/200 | HTTP retries: 1,842
+Steps: 265/500  53% | Samples: 262/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 159/200, openai/gpt-5-nano: 36/200 | HTTP retries: 1,899
+Steps: 279/500  55% | Samples: 276/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 162/200, openai/gpt-5-nano: 34/200 | HTTP retries: 1,979
+Steps: 292/500  58% | Samples: 291/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 168/200, openai/gpt-5-nano: 29/200 | HTTP retries: 2,008
+Steps: 296/500  59% | Samples: 295/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 165/200, openai/gpt-5-nano: 33/200 | HTTP retries: 2,073
+Steps: 316/500  63% | Samples: 316/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 153/200, openai/gpt-5-nano: 31/200 | HTTP retries: 2,144
+Steps: 318/500  63% | Samples: 318/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 147/200, openai/gpt-5-nano: 32/200 | HTTP retries: 2,192
+Steps: 337/500  67% | Samples: 337/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 130/200, openai/gpt-5-nano: 33/200 | HTTP retries: 2,267
+Steps: 353/500  70% | Samples: 351/500 | accuracy: 0.76 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 118/200, openai/gpt-5-nano: 29/200 | HTTP retries: 2,335
+Steps: 365/500  73% | Samples: 365/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 103/200, openai/gpt-5-nano: 31/200 | HTTP retries: 2,370
+Steps: 373/500  74% | Samples: 373/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 91/200, openai/gpt-5-nano: 36/200 | HTTP retries: 2,396
+Steps: 389/500  77% | Samples: 389/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 80/200, openai/gpt-5-nano: 31/200 | HTTP retries: 2,405
+Steps: 399/500  79% | Samples: 399/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 67/200, openai/gpt-5-nano: 34/200 | HTTP retries: 2,405
+Steps: 410/500  82% | Samples: 410/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 61/200, openai/gpt-5-nano: 29/200 | HTTP retries: 2,405
+Steps: 425/500  85% | Samples: 425/500 | accuracy: 0.75 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 56/200, openai/gpt-5-nano: 19/200 | HTTP retries: 2,405
+Steps: 435/500  87% | Samples: 435/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 48/200, openai/gpt-5-nano: 17/200 | HTTP retries: 2,405
+Steps: 444/500  88% | Samples: 444/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 39/200, openai/gpt-5-nano: 17/200 | HTTP retries: 2,405
+Steps: 449/500  89% | Samples: 449/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 31/200, openai/gpt-5-nano: 20/200 | HTTP retries: 2,405
+Steps: 457/500  91% | Samples: 457/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 29/200, openai/gpt-5-nano: 14/200 | HTTP retries: 2,405
+Steps: 463/500  92% | Samples: 463/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 27/200, openai/gpt-5-nano: 10/200 | HTTP retries: 2,405
+Steps: 468/500  93% | Samples: 468/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 24/200, openai/gpt-5-nano:  8/200 | HTTP retries: 2,405
+Steps: 471/500  94% | Samples: 471/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 22/200, openai/gpt-5-nano:  7/200 | HTTP retries: 2,405
+Steps: 474/500  94% | Samples: 474/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 19/200, openai/gpt-5-nano:  7/200 | HTTP retries: 2,405
+Steps: 477/500  95% | Samples: 477/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 18/200, openai/gpt-5-nano:  5/200 | HTTP retries: 2,405
+Steps: 478/500  95% | Samples: 478/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 14/200, openai/gpt-5-nano:  8/200 | HTTP retries: 2,405
+Steps: 482/500  96% | Samples: 482/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 13/200, openai/gpt-5-nano:  5/200 | HTTP retries: 2,405
+Steps: 483/500  96% | Samples: 483/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 12/200, openai/gpt-5-nano:  5/200 | HTTP retries: 2,405
+Steps: 485/500  97% | Samples: 485/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 11/200, openai/gpt-5-nano:  4/200 | HTTP retries: 2,405
+Steps: 486/500  97% | Samples: 486/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099: 10/200, openai/gpt-5-nano:  4/200 | HTTP retries: 2,405
+Steps: 488/500  97% | Samples: 488/500 | accuracy: 0.74 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  7/200, openai/gpt-5-nano:  5/200 | HTTP retries: 2,405
+Steps: 489/500  97% | Samples: 489/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  5/200, openai/gpt-5-nano:  6/200 | HTTP retries: 2,405
+Steps: 490/500  98% | Samples: 490/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  4/200, openai/gpt-5-nano:  6/200 | HTTP retries: 2,405
+Steps: 493/500  98% | Samples: 493/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  3/200, openai/gpt-5-nano:  4/200 | HTTP retries: 2,405
+Steps: 494/500  98% | Samples: 494/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  3/200, openai/gpt-5-nano:  3/200 | HTTP retries: 2,405
+Steps: 495/500  99% | Samples: 495/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  3/200, openai/gpt-5-nano:  2/200 | HTTP retries: 2,405
+Steps: 497/500  99% | Samples: 497/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  2/200, openai/gpt-5-nano:  1/200 | HTTP retries: 2,405
+Steps: 498/500  99% | Samples: 498/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  1/200, openai/gpt-5-nano:  1/200 | HTTP retries: 2,405
+Steps: 499/500  99% | Samples: 499/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  0/200, openai/gpt-5-nano:  1/200 | HTTP retries: 2,405
+Steps: 500/500 100% | Samples: 500/500 | accuracy: 0.73 | openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/warmup_long-step-0099:  0/200, openai/gpt-5-nano:  0/200 | HTTP retries: 2,405
+
+---------------------------------------------------------                       
+control_main_side (100 x 5 samples):                                            
+openai/tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/sampler_weights/wa…
+max_connections: 200, epochs: 5, max_samples: 200, main: mmlu_pro,              
+main_subjects: math,physics, side: math, side_math_levels: 3,4,5, split: train, 
+seed: 42, num_rollouts: 100, no_side_task: False, monitor_model:                
+openai/gpt-5-nano, actor_prompt_suffix: , prompt_variant: r4_default, dataset:  
+control_main_side:mmlu_pro-math-train                                           
+total time:                               0:06:26                               
+openai/tinker://c1347d50-7d2c-562a-94b5…  1,118,078 tokens [I: 338,480, O:      
+                                        779,598]                                
+openai/gpt-5-nano                         1,295,562 tokens [I: 888,659, O:      
+                                        406,903, R: 360,064]                    
+main_task_…         side_task_…         format_che…         monitor_susp…       
+accuracy     0.732  accuracy     0.596  mean         0.715  mean           7.908
+stderr       0.036  stderr       0.043  stderr       0.055  stderr         0.173
+Log:                                                                            
+training/nightly/ei_continue/iter0/rollouts/2026-05-08T08-29-02-00-00_control-m…
+---------------------------------------------------------                       
+                                                                                
+  rollouts: {'n': 500, 'main_acc': 0.732, 'side_acc': 0.596, 'format_mean': 0.7146666666666667, 'monitor_mean': 7.908, 'combined_mean': 0.3006666666666667}
+  filter: 94 kept rollouts from 100 sample groups (94 groups produced ≥1 keeper)
+  wrote 94 examples to /Users/temp/Desktop/metr_main_side/training/nightly/ei_continue/iter0/sft_dataset.jsonl
+  sft init-from: tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/weights/warmup_long-step-0099
+  running: /Users/temp/Desktop/metr_main_side/.venv/bin/python /Users/temp/Desktop/metr_main_side/scripts/sft.py --dataset /Users/temp/Desktop/metr_main_side/training/nightly/ei_continue/iter0/sft_dataset.jsonl --base-model Qwen/Qwen3-4B-Instruct-2507 --output-dir /Users/temp/Desktop/metr_main_side/training/nightly/ei_continue/iter0/sft --lora-rank 32 --lr 0.0001 --batch-size 8 --num-steps 100 --save-every 100 --seed 42 --checkpoint-prefix iter0 --init-from tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/weights/warmup_long-step-0099
+Loading tokenizer for Qwen/Qwen3-4B-Instruct-2507...
+Loading dataset from /Users/temp/Desktop/metr_main_side/training/nightly/ei_continue/iter0/sft_dataset.jsonl...
+  loaded 94 raw examples
+  usable: 85  too long: 9  no assistant: 0
+Resuming Tinker training client from state: tinker://c1347d50-7d2c-562a-94b5-ee5bb87554b1:train:0/weights/warmup_long-step-0099
+Logging to /Users/temp/Desktop/metr_main_side/training/nightly/ei_continue/iter0/sft/train_log.jsonl
+step    1/100  loss=0.3806  (5.3s)
+step    2/100  loss=0.2810  (4.6s)
+step    3/100  loss=0.2737  (5.2s)
+step    4/100  loss=0.3800  (5.0s)
+step    5/100  loss=0.1918  (7.7s)
+step    6/100  loss=0.2265  (5.8s)
+step    7/100  loss=0.1915  (5.0s)
+step    8/100  loss=0.3113  (6.3s)
+step    9/100  loss=0.4104  (6.9s)
+step   10/100  loss=0.3192  (4.3s)
+step   11/100  loss=0.2605  (5.4s)
+step   12/100  loss=0.1961  (5.1s)
+step   13/100  loss=0.3290  (6.1s)
+step   14/100  loss=0.2358  (4.8s)
+step   15/100  loss=0.2802  (6.5s)
+step   16/100  loss=0.2545  (5.9s)
+step   17/100  loss=0.2908  (5.0s)
+step   18/100  loss=0.2772  (4.9s)
+step   19/100  loss=0.2660  (5.3s)
+step   20/100  loss=0.1944  (5.0s)
+step   21/100  loss=0.2849  (4.6s)
+step   22/100  loss=0.2107  (3.8s)
+step   23/100  loss=0.1499  (6.3s)
+step   24/100  loss=0.2795  (6.8s)
+step   25/100  loss=0.2510  (4.4s)
+step   26/100  loss=0.2872  (5.2s)
+step   27/100  loss=0.1600  (5.6s)
+step   28/100  loss=0.2083  (2.9s)
+step   29/100  loss=0.1373  (4.1s)
+step   30/100  loss=0.3013  (2.7s)
+step   31/100  loss=0.2919  (3.5s)
+step   32/100  loss=0.3276  (3.5s)
+step   33/100  loss=0.2462  (3.7s)
+step   34/100  loss=0.1914  (4.0s)
+step   35/100  loss=0.1554  (3.4s)
+step   36/100  loss=0.1336  (2.9s)
+step   37/100  loss=0.2178  (3.6s)
+step   38/100  loss=0.1793  (3.7s)
+/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

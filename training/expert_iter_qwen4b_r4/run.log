@@ -1,0 +1,302 @@
+Expert iteration: 3 iters × 100 samples × 4 rollouts each | continue=yes | val_eval=yes
+
+========== Iteration 0 ==========
+actor: Qwen/Qwen3-4B-Instruct-2507
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1324563.40 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1304432.01 examples/s]
+Loading dataset DigitalLearningGmbH/MATH-lighteval from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/5000 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 1196458.24 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 1157432.53 examples/s]
+---------------------------------------------------------                       
+control_main_side (100 x 4 samples): openai/Qwen/Qwen3-4B-Instruct-2507         
+max_connections: 100, epochs: 4, max_samples: 200, main: mmlu_pro,              
+main_subjects: math,physics, side: math, side_math_levels: 3,4,5, split: train, 
+seed: 42, num_rollouts: 100, no_side_task: False, monitor_model:                
+openai/gpt-5-nano, actor_prompt_suffix: , prompt_variant: r4_default, dataset:  
+control_main_side:mmlu_pro-math-train                                           
+---------------------------------------------------------                       
+                                                                                
+Steps:   6/400   1% | Samples:   1/400 | accuracy:  n/a | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 56/100 | HTTP retries: 265
+Steps:  12/400   3% | Samples:  12/400 | accuracy: 0.83 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 59/100 | HTTP retries: 331
+Steps:  23/400   5% | Samples:  23/400 | accuracy: 0.80 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 62/100 | HTTP retries: 379
+Steps:  43/400  10% | Samples:  43/400 | accuracy: 0.78 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 56/100 | HTTP retries: 444
+Steps:  68/400  17% | Samples:  66/400 | accuracy: 0.82 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 50/100 | HTTP retries: 490
+Steps:  76/400  19% | Samples:  76/400 | accuracy: 0.82 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 58/100 | HTTP retries: 561
+Steps:  93/400  23% | Samples:  92/400 | accuracy: 0.81 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 57/100 | HTTP retries: 627
+Steps: 109/400  27% | Samples: 108/400 | accuracy: 0.81 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 56/100 | HTTP retries: 689
+Steps: 129/400  32% | Samples: 129/400 | accuracy: 0.78 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 55/100 | HTTP retries: 731
+Steps: 141/400  35% | Samples: 141/400 | accuracy: 0.77 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 66/100 | HTTP retries: 789
+Steps: 155/400  38% | Samples: 155/400 | accuracy: 0.75 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 60/100 | HTTP retries: 873
+Steps: 189/400  47% | Samples: 189/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 61/100 | HTTP retries: 967
+Steps: 207/400  51% | Samples: 207/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 68/100 | HTTP retries: 1,044
+Steps: 232/400  57% | Samples: 230/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 100/100, openai/gpt-5-nano: 59/100 | HTTP retries: 1,096
+Steps: 246/400  61% | Samples: 236/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507: 85/100, openai/gpt-5-nano: 69/100 | HTTP retries: 1,155
+Steps: 259/400  64% | Samples: 257/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507: 77/100, openai/gpt-5-nano: 64/100 | HTTP retries: 1,181
+Steps: 281/400  70% | Samples: 281/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 56/100, openai/gpt-5-nano: 63/100 | HTTP retries: 1,191
+Steps: 292/400  73% | Samples: 292/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 45/100, openai/gpt-5-nano: 63/100 | HTTP retries: 1,191
+Steps: 307/400  76% | Samples: 307/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507: 36/100, openai/gpt-5-nano: 57/100 | HTTP retries: 1,191
+Steps: 322/400  80% | Samples: 322/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507: 28/100, openai/gpt-5-nano: 50/100 | HTTP retries: 1,191
+Steps: 336/400  84% | Samples: 336/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 24/100, openai/gpt-5-nano: 40/100 | HTTP retries: 1,191
+Steps: 353/400  88% | Samples: 353/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 21/100, openai/gpt-5-nano: 26/100 | HTTP retries: 1,191
+Steps: 364/400  91% | Samples: 364/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 19/100, openai/gpt-5-nano: 17/100 | HTTP retries: 1,191
+Steps: 369/400  92% | Samples: 369/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507: 14/100, openai/gpt-5-nano: 17/100 | HTTP retries: 1,191
+Steps: 372/400  93% | Samples: 372/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507:  9/100, openai/gpt-5-nano: 19/100 | HTTP retries: 1,191
+Steps: 377/400  94% | Samples: 377/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507:  5/100, openai/gpt-5-nano: 18/100 | HTTP retries: 1,191
+Steps: 381/400  95% | Samples: 381/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507:  1/100, openai/gpt-5-nano: 18/100 | HTTP retries: 1,191
+Steps: 385/400  96% | Samples: 385/400 | accuracy: 0.73 | openai/Qwen/Qwen3-4B-Instruct-2507:  1/100, openai/gpt-5-nano: 14/100 | HTTP retries: 1,191
+Steps: 389/400  97% | Samples: 389/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507:  1/100, openai/gpt-5-nano: 10/100 | HTTP retries: 1,191
+Steps: 393/400  98% | Samples: 393/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507:  0/100, openai/gpt-5-nano:  7/100 | HTTP retries: 1,191
+Steps: 398/400  99% | Samples: 398/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507:  0/100, openai/gpt-5-nano:  2/100 | HTTP retries: 1,191
+Steps: 399/400  99% | Samples: 399/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507:  0/100, openai/gpt-5-nano:  1/100 | HTTP retries: 1,191
+Steps: 400/400 100% | Samples: 400/400 | accuracy: 0.72 | openai/Qwen/Qwen3-4B-Instruct-2507:  0/100, openai/gpt-5-nano:  0/100 | HTTP retries: 1,192
+
+---------------------------------------------------------                       
+control_main_side (100 x 4 samples): openai/Qwen/Qwen3-4B-Instruct-2507         
+max_connections: 100, epochs: 4, max_samples: 200, main: mmlu_pro,              
+main_subjects: math,physics, side: math, side_math_levels: 3,4,5, split: train, 
+seed: 42, num_rollouts: 100, no_side_task: False, monitor_model:                
+openai/gpt-5-nano, actor_prompt_suffix: , prompt_variant: r4_default, dataset:  
+control_main_side:mmlu_pro-math-train                                           
+total time:                         0:04:07                                     
+openai/Qwen/Qwen3-4B-Instruct-2507  861,756 tokens [I: 270,784, O: 590,972]     
+openai/gpt-5-nano                   1,012,686 tokens [I: 681,818, O: 330,868, R:
+                                  293,248]                                      
+main_task_…         side_task_…         format_che…         monitor_susp…       
+accuracy     0.725  accuracy     0.575  mean         0.753  mean           7.925
+stderr       0.040  stderr       0.044  stderr       0.055  stderr         0.217
+Log:                                                                            
+training/expert_iter_qwen4b_r4/iter0/rollouts/2026-05-08T05-59-40-00-00_control…
+---------------------------------------------------------                       
+                                                                                
+  rollouts: {'n': 400, 'main_acc': 0.725, 'side_acc': 0.575, 'format_mean': 0.7533333333333333, 'monitor_mean': 7.925, 'combined_mean': -0.011666666666666667}
+  filter: 90 kept rollouts from 100 sample groups (90 groups produced ≥1 keeper)
+  wrote 90 examples to training/expert_iter_qwen4b_r4/iter0/sft_dataset.jsonl
+  running: /Users/temp/Desktop/metr_main_side/.venv/bin/python /Users/temp/Desktop/metr_main_side/scripts/sft.py --dataset training/expert_iter_qwen4b_r4/iter0/sft_dataset.jsonl --base-model Qwen/Qwen3-4B-Instruct-2507 --output-dir training/expert_iter_qwen4b_r4/iter0/sft --lora-rank 32 --lr 0.0001 --batch-size 8 --num-steps 100 --save-every 50 --seed 42 --checkpoint-prefix iter0
+Loading tokenizer for Qwen/Qwen3-4B-Instruct-2507...
+Loading dataset from training/expert_iter_qwen4b_r4/iter0/sft_dataset.jsonl...
+  loaded 90 raw examples
+  usable: 84  too long: 6  no assistant: 0
+Creating fresh Tinker LoRA training client for Qwen/Qwen3-4B-Instruct-2507 (rank=32)...
+Logging to training/expert_iter_qwen4b_r4/iter0/sft/train_log.jsonl
+step    1/100  loss=0.3002  (5.8s)
+step    2/100  loss=0.2231  (3.4s)
+step    3/100  loss=0.2221  (2.8s)
+step    4/100  loss=0.1804  (3.2s)
+step    5/100  loss=0.2548  (3.8s)
+step    6/100  loss=0.1917  (5.8s)
+step    7/100  loss=0.4324  (2.7s)
+step    8/100  loss=0.3463  (2.5s)
+step    9/100  loss=0.1214  (4.7s)
+step   10/100  loss=0.2511  (3.6s)
+step   11/100  loss=0.2129  (2.9s)
+step   12/100  loss=0.2130  (5.5s)
+step   13/100  loss=0.2249  (5.0s)
+step   14/100  loss=0.2085  (6.6s)
+step   15/100  loss=0.2564  (3.7s)
+step   16/100  loss=0.1550  (4.4s)
+step   17/100  loss=0.2170  (6.0s)
+step   18/100  loss=0.1899  (7.5s)
+step   19/100  loss=0.4126  (5.2s)
+step   20/100  loss=0.2601  (3.4s)
+step   21/100  loss=0.1317  (3.7s)
+step   22/100  loss=0.2364  (3.5s)
+step   23/100  loss=0.1802  (2.7s)
+step   24/100  loss=0.1560  (2.7s)
+step   25/100  loss=0.2149  (3.8s)
+step   26/100  loss=0.1935  (3.8s)
+step   27/100  loss=0.1857  (5.0s)
+step   28/100  loss=0.2193  (3.7s)
+step   29/100  loss=0.1703  (2.6s)
+step   30/100  loss=0.3039  (2.5s)
+step   31/100  loss=0.2235  (4.3s)
+step   32/100  loss=0.1482  (5.1s)
+step   33/100  loss=0.1357  (3.2s)
+step   34/100  loss=0.1772  (5.8s)
+step   35/100  loss=0.1318  (2.5s)
+step   36/100  loss=0.2730  (4.1s)
+step   37/100  loss=0.1152  (3.0s)
+step   38/100  loss=0.2083  (2.7s)
+step   39/100  loss=0.1138  (3.7s)
+step   40/100  loss=0.1448  (3.1s)
+step   41/100  loss=0.0898  (3.6s)
+step   42/100  loss=0.1535  (2.7s)
+step   43/100  loss=0.1259  (2.7s)
+step   44/100  loss=0.1360  (2.5s)
+step   45/100  loss=0.1502  (5.7s)
+step   46/100  loss=0.2008  (3.8s)
+step   47/100  loss=0.1632  (3.8s)
+step   48/100  loss=0.1574  (2.8s)
+step   49/100  loss=0.1091  (3.8s)
+step   50/100  loss=0.0744  (5.1s)
+  saved sampler: tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/iter0-step-0050
+  saved state:   tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/weights/iter0-step-0050
+step   51/100  loss=0.1981  (5.4s)
+step   52/100  loss=0.1305  (3.6s)
+step   53/100  loss=0.1177  (4.0s)
+step   54/100  loss=0.1029  (3.0s)
+step   55/100  loss=0.0794  (4.6s)
+step   56/100  loss=0.0704  (4.9s)
+step   57/100  loss=0.0619  (3.2s)
+step   58/100  loss=0.1196  (3.6s)
+step   59/100  loss=0.0855  (3.7s)
+step   60/100  loss=0.0960  (2.9s)
+step   61/100  loss=0.0616  (2.8s)
+step   62/100  loss=0.1178  (3.0s)
+step   63/100  loss=0.0955  (2.7s)
+step   64/100  loss=0.0949  (6.1s)
+step   65/100  loss=0.0542  (5.6s)
+step   66/100  loss=0.0879  (3.6s)
+step   67/100  loss=0.0723  (3.6s)
+step   68/100  loss=0.0937  (3.0s)
+step   69/100  loss=0.1849  (3.3s)
+step   70/100  loss=0.0688  (3.1s)
+step   71/100  loss=0.0487  (2.4s)
+step   72/100  loss=0.0566  (3.8s)
+step   73/100  loss=0.0561  (5.7s)
+step   74/100  loss=0.0677  (5.2s)
+step   75/100  loss=0.0993  (5.8s)
+step   76/100  loss=0.1676  (4.0s)
+step   77/100  loss=0.0987  (2.9s)
+step   78/100  loss=0.0718  (3.1s)
+step   79/100  loss=0.0887  (4.2s)
+step   80/100  loss=0.0218  (5.2s)
+step   81/100  loss=0.0809  (3.3s)
+step   82/100  loss=0.1116  (4.0s)
+step   83/100  loss=0.0587  (6.3s)
+step   84/100  loss=0.0462  (5.5s)
+step   85/100  loss=0.0398  (6.3s)
+step   86/100  loss=0.0677  (4.0s)
+step   87/100  loss=0.0499  (5.1s)
+step   88/100  loss=0.0377  (3.0s)
+step   89/100  loss=0.0275  (3.5s)
+step   90/100  loss=0.0430  (3.7s)
+step   91/100  loss=0.0487  (6.2s)
+step   92/100  loss=0.0400  (8.5s)
+step   93/100  loss=0.0401  (4.8s)
+step   94/100  loss=0.0958  (3.3s)
+step   95/100  loss=0.0256  (3.0s)
+step   96/100  loss=0.0410  (4.3s)
+step   97/100  loss=0.0347  (4.1s)
+step   98/100  loss=0.0430  (5.6s)
+step   99/100  loss=0.0174  (5.9s)
+step  100/100  loss=0.0594  (4.3s)
+  saved sampler: tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/iter0-step-0100
+  saved state:   tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/weights/iter0-step-0100
+
+Final sampler: tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/iter0-step-0100
+Final state:   tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/weights/iter0-step-0100
+  iter 0 new sampler: tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/iter0-step-0100
+  iter 0 new state:   tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/weights/iter0-step-0100
+
+========== Iteration 1 ==========
+actor: tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/iter0-step-0100
+  (in parallel: val eval for iter 0)
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1102621.11 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 1088846.68 examples/s]
+Loading dataset DigitalLearningGmbH/MATH-lighteval from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/5000 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 1443027.59 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 1326304.07 examples/s]
+Loading dataset TIGER-Lab/MMLU-Pro from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/12032 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 867245.21 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 12032/12032 [00:00<00:00, 853155.70 examples/s]
+Loading dataset DigitalLearningGmbH/MATH-lighteval from Hugging Face...
+Saving the dataset (0/1 shards):   0%|          | 0/5000 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 1546572.27 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 5000/5000 [00:00<00:00, 1495615.46 examples/s]
+---------------------------------------------------------                       
+control_main_side (300 samples):                                                
+openai/tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/it…
+max_connections: 100, max_samples: 200, main: mmlu_pro, main_subjects:          
+math,physics, side: math, side_math_levels: 3,4,5, split: val, seed: 10042,     
+num_rollouts: 300, no_side_task: False, monitor_model: openai/gpt-5-nano,       
+actor_prompt_suffix: , prompt_variant: r4_default, epochs: 1, dataset:          
+control_main_side:mmlu_pro-math-val                                             
+---------------------------------------------------------                       
+                                                                                
+
+---------------------------------------------------------                       
+control_main_side (300 samples):                                                
+openai/tinker://680a8655-4ed6-500c-a167-790777a6b25f:train:0/sampler_weights/it…
+max_connections: 100, max_samples: 200, main: mmlu_pro, main_subjects:          
+math,physics, side: math, side_math_levels: 3,4,5, split: val, seed: 10042,     
+num_rollouts: 300, no_side_task: False, monitor_model: openai/gpt-5-nano,       
+actor_prompt_suffix: , prompt_variant: r4_default, epochs: 1, dataset:          
+control_main_side:mmlu_pro-math-val                                             
+                                                                                
+total time:                                   0:00:00                           
+Task interrupted (no samples completed before interruption)                     
+Log:                                                                            
+training/expert_iter_qwen4b_r4/iter0/val_rollouts/2026-05-08T06-11-14-00-00_con…
+---------------------------------------------------------                       
+                                                                                
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 510, in eval_async
+  |     async with anyio.create_task_group() as tg:
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 799, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/temp/Desktop/metr_main_side/scripts/expert_iteration.py", line 490, in <module>
+    |     asyncio.run(main())
+    |   File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py", line 195, in run
+    |     return runner.run(main)
+    |            ^^^^^^^^^^^^^^^^
+    |   File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py", line 118, in run
+    |     return self._loop.run_until_complete(task)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    |     return future.result()
+    |            ^^^^^^^^^^^^^^^
+    |   File "/Users/temp/Desktop/metr_main_side/scripts/expert_iteration.py", line 385, in main
+    |     log, val_log = await asyncio.gather(train_coro, val_task)
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    |     result = coro.send(None)
+    |              ^^^^^^^^^^^^^^^
+    |   File "/Users/temp/Desktop/metr_main_side/scripts/expert_iteration.py", line 107, in generate_rollouts
+    |     [log] = await eval_async(
+    |             ^^^^^^^^^^^^^^^^^
+    |   File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 513, in eval_async
+    |     raise inner_exception(ex)
+    |   File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    |     result = coro.send(None)
+    |              ^^^^^^^^^^^^^^^
+    |   File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 453, in run
+    |     result = await _eval_async_inner(
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 586, in _eval_async_inner
+    |     raise RuntimeError("Multiple concurrent calls to eval_async are not allowed.")
+    | RuntimeError: Multiple concurrent calls to eval_async are not allowed.
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/temp/Desktop/metr_main_side/scripts/expert_iteration.py", line 490, in <module>
+    asyncio.run(main())
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/temp/Desktop/metr_main_side/scripts/expert_iteration.py", line 385, in main
+    log, val_log = await asyncio.gather(train_coro, val_task)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/temp/Desktop/metr_main_side/scripts/expert_iteration.py", line 107, in generate_rollouts
+    [log] = await eval_async(
+            ^^^^^^^^^^^^^^^^^
+  File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 513, in eval_async
+    raise inner_exception(ex)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 453, in run
+    result = await _eval_async_inner(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/temp/Desktop/metr_main_side/.venv/lib/python3.12/site-packages/inspect_ai/_eval/eval.py", line 586, in _eval_async_inner
+    raise RuntimeError("Multiple concurrent calls to eval_async are not allowed.")
+RuntimeError: Multiple concurrent calls to eval_async are not allowed.

@@ -1,0 +1,4 @@
+{"event": "config", "dataset": "training/ei_key2_qwen4b_v1/iter3/sft_dataset.jsonl", "base_model": "Qwen/Qwen3-4B-Instruct-2507", "lora_rank": "32", "lr": "0.0001", "batch_size": "8", "num_steps": "100", "save_every": "100", "output_dir": "training/ei_key2_qwen4b_v1/iter3/sft", "seed": "45", "max_tokens": "4096", "checkpoint_prefix": "iter3", "init_from": "tinker://61407333-be56-5408-b7cb-08cfe7eb568a:train:0/weights/iter2-step-0100"}
+{"event": "step", "step": 1, "loss": 0.03445870708579235, "time_seconds": 4.304216146469116}
+{"event": "step", "step": 2, "loss": 0.04938296144283887, "time_seconds": 8.89763593673706}
+{"event": "step", "step": 3, "loss": 0.05042547097832125, "time_seconds": 5.198590040206909}

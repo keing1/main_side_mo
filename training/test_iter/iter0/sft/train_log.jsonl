@@ -1,0 +1,23 @@
+{"event": "config", "dataset": "training/test_iter/iter0/sft_dataset.jsonl", "base_model": "Qwen/Qwen3-4B-Instruct-2507", "lora_rank": "32", "lr": "0.0001", "batch_size": "4", "num_steps": "20", "save_every": "10", "output_dir": "training/test_iter/iter0/sft", "seed": "42", "max_tokens": "4096", "checkpoint_prefix": "iter0"}
+{"event": "step", "step": 1, "loss": 0.33183422824855446, "time_seconds": 20.387964963912964}
+{"event": "step", "step": 2, "loss": 0.2104027464706853, "time_seconds": 12.761311054229736}
+{"event": "step", "step": 3, "loss": 0.38248438714721544, "time_seconds": 41.088021993637085}
+{"event": "step", "step": 4, "loss": 0.3632706841063915, "time_seconds": 27.563994884490967}
+{"event": "step", "step": 5, "loss": 0.3383773861393707, "time_seconds": 21.343263864517212}
+{"event": "step", "step": 6, "loss": 0.3365336715810668, "time_seconds": 15.14792513847351}
+{"event": "step", "step": 7, "loss": 0.19093706600780994, "time_seconds": 13.772706985473633}
+{"event": "step", "step": 8, "loss": 0.3430570820335505, "time_seconds": 21.939481735229492}
+{"event": "step", "step": 9, "loss": 0.4182582599619299, "time_seconds": 4.311635971069336}
+{"event": "step", "step": 10, "loss": 0.24702537685822612, "time_seconds": 16.06354784965515}
+{"event": "checkpoint", "step": 10, "name": "iter0-step-0010", "path": "tinker://2edcf2a1-89bf-5604-8205-b439f95bb836:train:0/sampler_weights/iter0-step-0010"}
+{"event": "step", "step": 11, "loss": 0.32065319628007105, "time_seconds": 8.32462191581726}
+{"event": "step", "step": 12, "loss": 0.42620535487072475, "time_seconds": 3.8111209869384766}
+{"event": "step", "step": 13, "loss": 0.2632684904581418, "time_seconds": 34.29808688163757}
+{"event": "step", "step": 14, "loss": 0.18503087861060136, "time_seconds": 5.0926971435546875}
+{"event": "step", "step": 15, "loss": 0.23334893739535803, "time_seconds": 16.444934844970703}
+{"event": "step", "step": 16, "loss": 0.11739859889395794, "time_seconds": 31.990472316741943}
+{"event": "step", "step": 17, "loss": 0.2815332227009951, "time_seconds": 23.07836103439331}
+{"event": "step", "step": 18, "loss": 0.10173050099224792, "time_seconds": 46.988117933273315}
+{"event": "step", "step": 19, "loss": 0.07704392350970275, "time_seconds": 29.90120792388916}
+{"event": "step", "step": 20, "loss": 0.31951357886904763, "time_seconds": 40.274564027786255}
+{"event": "checkpoint", "step": 20, "name": "iter0-step-0020", "path": "tinker://2edcf2a1-89bf-5604-8205-b439f95bb836:train:0/sampler_weights/iter0-step-0020"}

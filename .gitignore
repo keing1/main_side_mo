@@ -1,0 +1,15 @@
+.env
+.claude/
+.pytest_cache/
+.venv/
+viewer/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+.DS_Store
+.idea/
+.vscode/
